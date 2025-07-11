@@ -16,7 +16,7 @@ Based on [OpenID Client](https://www.npmjs.com/package/openid-client).
 
 ---
 
-## ** Node.js/JavaScript Adapter [keycloak-js](https://www.keycloak.org/securing-apps/javascript-adapter)**
+## Node.js/JavaScript Adapter [keycloak-js](https://www.keycloak.org/securing-apps/javascript-adapter)
 
 **Benefits:**
 - **Keycloak-Specific:** Deep integration with Keycloak, including session status, SSO logout, and fine-grained Keycloak features.
