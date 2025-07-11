@@ -3,15 +3,15 @@
 Based on [OpenID Client](https://www.npmjs.com/package/openid-client).
 
 **Benefits:**
-- **Standards-Based & Provider-Agnostic:** Supports any OpenID Connect-compliant provider, not just Keycloak.
-- **Backend Focused:** Designed for Node.js server-side use (Express, Koa, etc.).
-- **Modern, Actively Maintained:** Trusted by the broader Node.js/OAuth community.
+- **Standards-Based & Provider-Agnostic:** Can be modified to support any OpenID Connect-compliant provider, not just Keycloak.
+- **Backend Focused:** Designed for Node.js server-side use (Express, etc.).
+- **Modern, Actively Maintained OIDC Libraries:** Trusted by the broader Node.js/OAuth community.
 - **Explicit & Flexible:** You control the OIDC flow, token handling, refresh, and session storage (e.g., Redis).
-- **No Keycloak Lock-In:** You can switch OIDC providers without rewriting authentication logic.
+- **No Keycloak Lock-In:** You can switch OIDC providers.
 
 **Costs/Limitations:**
 - **Less Keycloak-Specific Features:** Doesn’t expose Keycloak-specific features (e.g., Keycloak session status, Keycloak-specific token endpoints, or easily handling Keycloak SSO logout).
-- **More Manual Work:** You must handle session storage, token refresh, and user management.
+- **More Complex:** Uses NGINX Reverse proxy and Redis external session storage, token refresh, and user management.
 - **No Frontend Integration:** Not intended for browser apps (SPAs); only backend/server use.
 
 ---
@@ -34,13 +34,13 @@ Based on [OpenID Client](https://www.npmjs.com/package/openid-client).
 
 ## **Summary Table**
 
-| Feature                         | openid-client          | keycloak-js               |
+| Feature                         | SSO Gateway (openid-client)         | JS Adapter (keycloak-js)               |
 |----------------------------------|------------------------|---------------------------|
 | Use Case                        | Node.js backend        | Browser (SPA)             |
 | Provider Support                | Any OIDC               | Keycloak only             |
 | Flexibility                     | High                   | Medium/Low                |
 | Keycloak-specific features       | No                     | Yes                       |
-| Session & Token Management       | Manual                 | Automatic                 |
+| Session & Token Management       | Redis (external)                 | Automatic                 |
 | Lock-in                         | No                     | Yes                       |
 | Official Keycloak Support        | No                     | Yes                       |
 | Frontend Token Handling          | No                     | Yes                       |
