@@ -1,8 +1,4 @@
-
-
----
-
-## 1. **SSO Gateway (openid-client)**
+# **SSO Gateway (openid-client)**
 
 **Benefits:**
 - **Standards-Based & Provider-Agnostic:** Supports any OpenID Connect-compliant provider, not just Keycloak.
@@ -18,7 +14,7 @@
 
 ---
 
-## 2. **keycloak-js (JavaScript adapter)**
+## ** Node.js/JavaScript Adapter [keycloak-js](https://www.keycloak.org/securing-apps/javascript-adapter)**
 
 **Benefits:**
 - **Keycloak-Specific:** Deep integration with Keycloak, including session status, SSO logout, and fine-grained Keycloak features.
@@ -52,14 +48,7 @@
 ### **Which Should You Use?**
 
 - **For Node.js backends:**  
-  Stick with **openid-client**. It’s flexible, modern, and lets you use any OIDC provider, including Keycloak.
+  Stick with SSO Gateway ([openid-client](https://www.npmjs.com/package/openid-client)). Can use for any OIDC provider, including Keycloak.
 
 - **For browser-based SPAs (React, Angular, etc.):**  
-  Use **keycloak-js** if you want seamless Keycloak SSO, session management, and features like silent refresh and SSO logout.
-
----
-
-**Bottom Line:**  
-You are using the right tool (**openid-client**) for your backend Node.js service. If you later build a frontend SPA that needs tight integration with Keycloak’s UI/session, consider **keycloak-js** there.
-
-Let me know if you want more details or have a specific use case in mind!
+  Use the JS adapter if you want seamless Keycloak SSO, session management, and features like silent refresh and SSO logout.
