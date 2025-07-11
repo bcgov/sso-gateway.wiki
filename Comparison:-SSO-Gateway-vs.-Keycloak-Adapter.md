@@ -1,4 +1,6 @@
-# **SSO Gateway (openid-client)**
+# **SSO Gateway**
+
+Based on [OpenID Client](https://www.npmjs.com/package/openid-client).
 
 **Benefits:**
 - **Standards-Based & Provider-Agnostic:** Supports any OpenID Connect-compliant provider, not just Keycloak.
